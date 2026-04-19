@@ -1,0 +1,1 @@
+const getPercent = (obt, tot) => (obt / tot) * 100;

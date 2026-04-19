@@ -1,0 +1,1 @@
+const getSpeed = (d, t) => t > 0 ? d / t : "Invalid time";
